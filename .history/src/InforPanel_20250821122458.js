@@ -1,0 +1,15 @@
+import React from 'react';
+import './Style.css';
+
+function InforPanel() {
+  return (
+    <div className='info-panel'>
+      <p>Thời gian:</p>
+      <p type='text'>real time</p>
+      <p>Thông tin camera:</p>
+      <p>Hành động:</p>
+    </div>
+  );
+}
+
+export default InforPanel;

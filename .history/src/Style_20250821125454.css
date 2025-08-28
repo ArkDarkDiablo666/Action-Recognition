@@ -1,0 +1,64 @@
+.app {
+    display: flex;
+    height: 100vh;   /* full chiều cao màn hình */
+    width: 100vw;    /* full chiều rộng màn hình */
+  }
+  
+  .camera-view {
+    background-color: #eff3b9;
+    flex: 4;  /* chiếm 80% ngang */
+    height: 100%;
+  }
+  
+  .info-panel {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 2%;          
+    padding: 3% 2.5%;   
+    flex: 1;         
+    height: 100%;
+    box-sizing: border-box;
+  }
+  
+  .info-panel .frame {
+    display: flex;
+    flex-direction: column;
+    gap: 4%;   /* khoảng cách giữa các nhóm */
+    width: 100%;
+    height: auto;
+  }
+  
+  .info-panel .div {
+    display: flex;
+    flex-direction: column;
+    gap: 1%;
+    width: 100%;
+  }
+  
+  .info-panel .text-wrapper {
+    color: #000000;
+    font-family: 'Gotham';
+    font-size: 2vh;   
+    font-weight: 600;
+  }
+  
+  .info-panel .div-wrapper {
+    display: flex;
+    align-items: center;
+    background-color: #e4e4e4;
+    border-radius: 1vh;   
+    height: 15%;          
+    padding: 1%;         
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .info-panel .text-wrapper-2 {
+    color: #696868;
+    font-family: 'Gotham';
+    font-size: 2vh;   
+    font-weight: 400;
+    white-space: nowrap;
+  }
+  

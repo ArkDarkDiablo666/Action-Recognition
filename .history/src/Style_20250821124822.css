@@ -1,0 +1,64 @@
+.app {
+    display: flex;
+    height: 100vh;   /* full chiều cao màn hình */
+    width: 100vw;    /* full chiều rộng màn hình */
+  }
+  
+  .camera-view {
+    background-color: #eff3b9;
+    flex: 4;  /* chiếm 80% ngang */
+    height: 100%;
+  }
+  
+  .info-panel {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 2%;          /* khoảng cách giữa các block theo % */
+    padding: 3% 2.5%;   /* padding trên-dưới 5%, trái-phải 3% */
+    flex: 1;          /* chiếm 20% ngang */
+    height: 100%;
+    box-sizing: border-box;
+  }
+  
+  .info-panel .frame {
+    display: flex;
+    flex-direction: column;
+    gap: 4%;   /* khoảng cách giữa các nhóm */
+    width: 100%;
+    height: auto;
+  }
+  
+  .info-panel .div {
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+    width: 100%;
+  }
+  
+  .info-panel .text-wrapper {
+    color: #000000;
+    font-family: "Inter-Bold", Helvetica;
+    font-size: 2vh;   /* co theo chiều cao màn hình */
+    font-weight: 700;
+  }
+  
+  .info-panel .div-wrapper {
+    display: flex;
+    align-items: center;
+    background-color: #e4e4e4;
+    border-radius: 1vh;   /* bo góc theo % chiều cao */
+    height: 10%;          /* mỗi ô chiếm khoảng 10% chiều cao panel */
+    padding: 2%;          /* padding co giãn */
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .info-panel .text-wrapper-2 {
+    color: #7e7c7c;
+    font-family: "Inter-Regular", Helvetica;
+    font-size: 2vh;   /* chữ co giãn */
+    font-weight: 400;
+    white-space: nowrap;
+  }
+  
